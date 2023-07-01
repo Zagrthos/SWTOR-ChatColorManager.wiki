@@ -22,8 +22,8 @@ The next click on "Save" starts the export process and all files are processed. 
 
 ## What are the tools for?
 The tools can be used to open the individual folders that the program needs for its work.
-- "Character directory": This opens the local SWTOR storage directory.
-- "Backup directory": This directory is located in the local SWTOR storage directory and is called "Backups" there.
+- "Character folder": This opens the local SWTOR storage directory.
+- "Backup folder": This directory is located in the local SWTOR storage directory and is called "Backups" there.
 - "Log files": This directory is where all the logs of the program are stored. These are very helpful to me (the developer) for troubleshooting. Therefore, every time an error occurs, the appropriate log file should be sent along with it.
 - "Settings" This opens the settings, more in the lower part.
 
@@ -40,7 +40,7 @@ There are also two more tools in the "File" menu:
 - "Enable Autosave": This function saves the entered chat colors independently every x minutes. The autosave requires a restart of the app!
 - "Autosave Interval": The saving interval of the autosave data.
 - "Save last colors when closing the app": All entered chat colors of the current import file will be saved in an independent file when closing.
-- "Open last colors when starting the app": All the last saved app close will be reloaded and opened on startup.
+- "Reload last colors when starting the app": All the last saved app close will be reloaded and opened on startup.
 
 ### Update settings
 - "Search Interval": sets the respective search interval for new program updates.
